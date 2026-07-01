@@ -1,0 +1,1015 @@
+FECHA: 2026-05-27 04:32:09
+METODO: GET
+GET: []
+BODY: 
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 04:32:41
+METODO: GET
+GET: {"hub_mode":"subscribe","hub_challenge":"1232123613","hub_verify_token":"ProyectoUPN"}
+BODY: 
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 04:32:58
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0U5MTI3QzhGNzZEOEM2NjlFNEVFNThCQTYwNzc4NQA=","timestamp":"1779874376","text":{"body":"Dime que siii :((("},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+RESPUESTA AUTOMÁTICA ENVIADA
+TELEFONO: 51902788276
+RESPUESTA: Hola Leo, recibimos tu mensaje: "Dime que siii :(((". Escribe una opción: asistencia, pensión o matrícula.
+RESULTADO: {"ok":false,"http_code":0,"respuesta":null,"respuesta_raw":false,"error_curl":"SSL certificate problem: unable to get local issuer certificate"}
+-----------------------------
+FECHA: 2026-05-27 04:47:40
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwNUM1NDU4RkQ5OTVEQTcyQTAA","status":"sent","timestamp":"1779875258","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 04:47:42
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwNUM1NDU4RkQ5OTVEQTcyQTAA","status":"delivered","timestamp":"1779875260","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 04:50:24
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI1QjhCRjYwQjc4NUEzMEU0QzAA","status":"sent","timestamp":"1779875422","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"utility","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 04:50:25
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI1QjhCRjYwQjc4NUEzMEU0QzAA","status":"delivered","timestamp":"1779875423","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"utility","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:20:25
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwNUM1NDU4RkQ5OTVEQTcyQTAA","status":"read","timestamp":"1779877223","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:20:25
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI1QjhCRjYwQjc4NUEzMEU0QzAA","status":"read","timestamp":"1779877223","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"utility","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:20:52
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0U2RjY2Mzg1RTlFNkI1MDBBMkRDQTJDRUZDN0NBMwA=","timestamp":"1779870531","text":{"body":"Funcionas?"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+RESPUESTA AUTOMÁTICA ENVIADA
+TELEFONO: 51902788276
+RESPUESTA: Hola Leo, recibimos tu mensaje: "Funcionas?". Escribe una opción: asistencia, pensión o matrícula.
+RESULTADO: {"ok":true,"http_code":200,"respuesta":{"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJBNEM5RUJEMDhFOEEyREQxMTQA"}]},"respuesta_raw":"{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"51902788276\",\"wa_id\":\"51902788276\"}],\"messages\":[{\"id\":\"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJBNEM5RUJEMDhFOEEyREQxMTQA\"}]}","error_curl":""}
+-----------------------------
+FECHA: 2026-05-27 05:20:54
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJBNEM5RUJEMDhFOEEyREQxMTQA","status":"delivered","timestamp":"1779877253","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:20:54
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJBNEM5RUJEMDhFOEEyREQxMTQA","status":"sent","timestamp":"1779877252","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:21:01
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJBNEM5RUJEMDhFOEEyREQxMTQA","status":"read","timestamp":"1779877259","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:21:08
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0YyQTY3NzJFRUI3M0FEMDg2MkM4Njg5QkEzNUEyNgA=","timestamp":"1779877266","text":{"body":"xd"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+RESPUESTA AUTOMÁTICA ENVIADA
+TELEFONO: 51902788276
+RESPUESTA: Hola Leo, recibimos tu mensaje: "xd". Escribe una opción: asistencia, pensión o matrícula.
+RESULTADO: {"ok":true,"http_code":200,"respuesta":{"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI3MjVGNTZBMjQxRjI2MjlGRDMA"}]},"respuesta_raw":"{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"51902788276\",\"wa_id\":\"51902788276\"}],\"messages\":[{\"id\":\"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI3MjVGNTZBMjQxRjI2MjlGRDMA\"}]}","error_curl":""}
+-----------------------------
+FECHA: 2026-05-27 05:21:10
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI3MjVGNTZBMjQxRjI2MjlGRDMA","status":"sent","timestamp":"1779877268","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:21:10
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI3MjVGNTZBMjQxRjI2MjlGRDMA","status":"read","timestamp":"1779877268","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:21:13
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzI5NjgwRENEQjdENzlFM0FDQjk4RjgxQTE3QzU0MAA=","timestamp":"1779877271","text":{"body":"Llala"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+RESPUESTA AUTOMÁTICA ENVIADA
+TELEFONO: 51902788276
+RESPUESTA: Hola Leo, recibimos tu mensaje: "Llala". Escribe una opción: asistencia, pensión o matrícula.
+RESULTADO: {"ok":true,"http_code":200,"respuesta":{"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIzOTZERTUzQ0ZBRkY4MzA1OUMA"}]},"respuesta_raw":"{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"51902788276\",\"wa_id\":\"51902788276\"}],\"messages\":[{\"id\":\"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIzOTZERTUzQ0ZBRkY4MzA1OUMA\"}]}","error_curl":""}
+-----------------------------
+FECHA: 2026-05-27 05:21:15
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIzOTZERTUzQ0ZBRkY4MzA1OUMA","status":"sent","timestamp":"1779877273","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:21:15
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIzOTZERTUzQ0ZBRkY4MzA1OUMA","status":"read","timestamp":"1779877273","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:21:18
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzJERjMyOEJFMjJGMDE2MzdDMzk0NzgyMjUyQUZGQQA=","timestamp":"1779877276","text":{"body":"Ppapapapap"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+RESPUESTA AUTOMÁTICA ENVIADA
+TELEFONO: 51902788276
+RESPUESTA: Hola Leo, recibimos tu mensaje: "Ppapapapap". Escribe una opción: asistencia, pensión o matrícula.
+RESULTADO: {"ok":true,"http_code":200,"respuesta":{"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJENDNENzNGQjRCNTdFNjU1QUYA"}]},"respuesta_raw":"{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"51902788276\",\"wa_id\":\"51902788276\"}],\"messages\":[{\"id\":\"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJENDNENzNGQjRCNTdFNjU1QUYA\"}]}","error_curl":""}
+-----------------------------
+FECHA: 2026-05-27 05:21:19
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJENDNENzNGQjRCNTdFNjU1QUYA","status":"sent","timestamp":"1779877277","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:21:20
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJENDNENzNGQjRCNTdFNjU1QUYA","status":"read","timestamp":"1779877278","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:22:10
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIyOEMzNTZEQTNGNzU5MDk4NkIA","status":"sent","timestamp":"1779877327","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"utility","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:22:11
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIyOEMzNTZEQTNGNzU5MDk4NkIA","status":"delivered","timestamp":"1779877328","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"utility","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 05:22:20
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIyOEMzNTZEQTNGNzU5MDk4NkIA","status":"read","timestamp":"1779877337","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"utility","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 06:03:29
+METODO: GET
+GET: {"hub_mode":"subscribe","hub_challenge":"1951910225","hub_verify_token":"ProyectoUPN"}
+BODY: 
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 06:04:51
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwMUY0MzgxMjc0QkNFMEJGOUMA","status":"sent","timestamp":"1779879889","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 06:04:52
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwMUY0MzgxMjc0QkNFMEJGOUMA","status":"delivered","timestamp":"1779879890","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 06:05:03
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwMUY0MzgxMjc0QkNFMEJGOUMA","status":"read","timestamp":"1779879901","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 06:14:40
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzZGNDdGNTk0Njc3NEQ5MUVDOTA1Qjk1QjQzNDZDQQA=","timestamp":"1779880478","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+RESPUESTA AUTOMÁTICA ENVIADA
+TELEFONO: 51902788276
+RESPUESTA: Hola Leo, soy el chatbot de Nivel A. Puedes escribir: asistencia, pensión o matrícula.
+RESULTADO: {"ok":true,"http_code":200,"respuesta":{"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI0MUY1QkZDMkVBMkRGMDM1RkYA"}]},"respuesta_raw":"{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"51902788276\",\"wa_id\":\"51902788276\"}],\"messages\":[{\"id\":\"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI0MUY1QkZDMkVBMkRGMDM1RkYA\"}]}","error_curl":""}
+-----------------------------
+FECHA: 2026-05-27 06:14:42
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI0MUY1QkZDMkVBMkRGMDM1RkYA","status":"sent","timestamp":"1779880479","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 06:14:42
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI0MUY1QkZDMkVBMkRGMDM1RkYA","status":"read","timestamp":"1779880480","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\ImplementacionChatBot
+-----------------------------
+FECHA: 2026-05-27 06:31:15
+METODO: GET
+GET: {"hub_mode":"subscribe","hub_challenge":"412465110","hub_verify_token":"ProyectoUPN"}
+BODY: 
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 06:31:42
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzA5NTA4NUEyMTUxNjYyNTdGQkI1REZDOUNBNzcwRAA=","timestamp":"1779881500","text":{"body":"A\u00fan funcionas?"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+RESPUESTA AUTOMÁTICA ENVIADA
+TELEFONO: 51902788276
+RESPUESTA: Hola Leo, recibimos tu mensaje: "Aún funcionas?". Escribe una opción: asistencia, pensión o matrícula.
+RESULTADO: {"ok":true,"http_code":200,"respuesta":{"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4NzY5QzNENTFDMDY3QjQwMTUA"}]},"respuesta_raw":"{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"51902788276\",\"wa_id\":\"51902788276\"}],\"messages\":[{\"id\":\"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4NzY5QzNENTFDMDY3QjQwMTUA\"}]}","error_curl":""}
+-----------------------------
+FECHA: 2026-05-27 06:31:44
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4NzY5QzNENTFDMDY3QjQwMTUA","status":"sent","timestamp":"1779881502","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 06:31:44
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4NzY5QzNENTFDMDY3QjQwMTUA","status":"read","timestamp":"1779881502","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 06:31:51
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0M2MkJDNDZEQTc2NzlEMDlFRDJDNEU1NTk0NkY4RAA=","timestamp":"1779881508","text":{"body":"Parece que siii"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+RESPUESTA AUTOMÁTICA ENVIADA
+TELEFONO: 51902788276
+RESPUESTA: Hola Leo, recibimos tu mensaje: "Parece que siii". Escribe una opción: asistencia, pensión o matrícula.
+RESULTADO: {"ok":true,"http_code":200,"respuesta":{"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJFMUJDNjFDNTlBRUY4MTY1NTQA"}]},"respuesta_raw":"{\"messaging_product\":\"whatsapp\",\"contacts\":[{\"input\":\"51902788276\",\"wa_id\":\"51902788276\"}],\"messages\":[{\"id\":\"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJFMUJDNjFDNTlBRUY4MTY1NTQA\"}]}","error_curl":""}
+-----------------------------
+FECHA: 2026-05-27 06:31:52
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJFMUJDNjFDNTlBRUY4MTY1NTQA","status":"sent","timestamp":"1779881510","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 06:31:53
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJFMUJDNjFDNTlBRUY4MTY1NTQA","status":"read","timestamp":"1779881510","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 07:03:04
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJGMTI5NjRCNjBDMDBFOUMwRkMA","status":"delivered","timestamp":"1779851237","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 13:54:49
+METODO: GET
+GET: []
+BODY: 
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:14:02
+METODO: GET
+GET: {"hub_mode":"subscribe","hub_challenge":"35863723","hub_verify_token":"ProyectoUPN"}
+BODY: 
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:14:45
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0ZFRjJEOEM3MjZGNUNDRjQwMjcwNzhBMzVDRTQ1OQA=","timestamp":"1779920081","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+RESPUESTA AUTOMÁTICA ENVIADA
+TELEFONO: 51902788276
+RESPUESTA: Hola Leo, soy el chatbot de Nivel A. Puedes escribir: asistencia, pensión o matrícula.
+RESULTADO: {"ok":false,"http_code":401,"respuesta":{"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"ATWN9koiMK16mn-4JV9d8t3"}},"respuesta_raw":"{\"error\":{\"message\":\"Authentication Error\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATWN9koiMK16mn-4JV9d8t3\"}}","error_curl":""}
+-----------------------------
+FECHA: 2026-05-27 17:26:58
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0UxNTQxOEFDRkExQjcwRDEwNzgzNUZFRjUxOTVBNAA=","timestamp":"1779920815","text":{"body":"Funciona"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+RESPUESTA AUTOMÁTICA ENVIADA
+TELEFONO: 51902788276
+RESPUESTA: Hola Leo, recibimos tu mensaje: "Funciona". Escribe una opción: asistencia, pensión o matrícula.
+RESULTADO: {"ok":false,"http_code":401,"respuesta":{"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"Ah_od1Jd_-qfUVPV-7E-cb4"}},"respuesta_raw":"{\"error\":{\"message\":\"Authentication Error\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ah_od1Jd_-qfUVPV-7E-cb4\"}}","error_curl":""}
+-----------------------------
+FECHA: 2026-05-27 17:28:39
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0JBN0MxN0IwRjA4MUMzN0I1RTBFOUVGMzA1Mjc4NgA=","timestamp":"1779920916","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+RESPUESTA AUTOMÁTICA ENVIADA
+TELEFONO: 51902788276
+RESPUESTA: Hola Leo, soy el chatbot de Nivel A. Puedes escribir: asistencia, pensión o matrícula.
+RESULTADO: {"ok":false,"http_code":401,"respuesta":{"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AHBIpLxYLkwlILNZEFR8mtv"}},"respuesta_raw":"{\"error\":{\"message\":\"Authentication Error\",\"code\":190,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHBIpLxYLkwlILNZEFR8mtv\"}}","error_curl":""}
+-----------------------------
+FECHA: 2026-05-27 17:37:02
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0ZCMkE2RUQ5N0Q4MDhGMzQ1QTEzNDA4QzA4NTg0MgA=","timestamp":"1779921419","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:39:21
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0YyRUI2MUI5OEJDNzFGMUVCQUUzMkJCQUQ3MThFNgA=","timestamp":"1779921558","text":{"body":"???"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:42:48
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzEzRTJGQjcyRTcwQkM4NTYwNzFENjk3OURGODg5NwA=","timestamp":"1779921764","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:42:51
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4NTk5NDM3RjExQUZGMTk1QTUA","status":"sent","timestamp":"1779921768","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:42:52
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4NTk5NDM3RjExQUZGMTk1QTUA","status":"read","timestamp":"1779921768","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:43:00
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0VDMzRCMDNBNUE0QTcxMDMwQTU4NjE4Qjc1NUFGMQA=","timestamp":"1779921777","text":{"body":"Asistencia"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:43:03
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJBOTVBOUQzNjBEMkU0RDdCMEMA","status":"sent","timestamp":"1779921780","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:43:05
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJBOTVBOUQzNjBEMkU0RDdCMEMA","status":"read","timestamp":"1779921781","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:43:12
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0U4RjAxQUQ4M0UyMUNEQjk0RUVFNkI0MzQ0QzgyMQA=","timestamp":"1779921789","text":{"body":"Alumnos"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:43:15
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwQTg0QjI3MTgyNjRDNjZFNEUA","status":"sent","timestamp":"1779921792","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:43:17
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwQTg0QjI3MTgyNjRDNjZFNEUA","status":"read","timestamp":"1779921793","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:43:24
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0NDRDk3QzIwMTRBQjk5Mjc5MkJGRTNDNTFCMEMyOQA=","timestamp":"1779921800","text":{"body":"Inasistencia"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:43:27
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJFMEIyQzM4Rjc4MUMwMkE3MzQA","status":"sent","timestamp":"1779921804","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:43:28
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJFMEIyQzM4Rjc4MUMwMkE3MzQA","status":"read","timestamp":"1779921804","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:45:19
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"~clau"},"wa_id":"51921287226","user_id":"PE.1211031814337920"}],"messages":[{"from":"51921287226","from_user_id":"PE.1211031814337920","id":"wamid.HBgLNTE5MjEyODcyMjYVAgASGCBBQ0M4ODc1M0IyRDFDOEI3ODQ3QTAzRTEyM0Y0QkEzRQA=","timestamp":"1779921915","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:45:24
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51921287226","user_id":"PE.1211031814337920"}],"statuses":[{"id":"wamid.HBgLNTE5MjEyODcyMjYVAgARGBIzMDY4RDdDNTQ1QjVGNzMyMzIA","status":"sent","timestamp":"1779921921","recipient_id":"51921287226","recipient_user_id":"PE.1211031814337920","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 17:45:26
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51921287226","user_id":"PE.1211031814337920"}],"statuses":[{"id":"wamid.HBgLNTE5MjEyODcyMjYVAgARGBIzMDY4RDdDNTQ1QjVGNzMyMzIA","status":"read","timestamp":"1779921921","recipient_id":"51921287226","recipient_user_id":"PE.1211031814337920","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 18:10:40
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0U0ODkzMUVFRUJFRjcxODgzNDM3NUUyQzU5MzQ3RAA=","timestamp":"1779923435","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 18:10:43
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJGNjAzMkJGNzYyM0IwODUyODMA","status":"sent","timestamp":"1779923440","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 18:10:44
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJGNjAzMkJGNzYyM0IwODUyODMA","status":"read","timestamp":"1779923440","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 18:10:45
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJGNjAzMkJGNzYyM0IwODUyODMA","status":"delivered","timestamp":"1779923440","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 18:13:00
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0M2Q0UzNDc0NTFBOTA3M0M1RkZBQUZFN0FGMUE5MgA=","timestamp":"1779923576","text":{"body":"Adi\u00f3s"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 18:13:03
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI0Mjg1REVGQzA3NjM0REYzQUQA","status":"sent","timestamp":"1779923580","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 18:13:04
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI0Mjg1REVGQzA3NjM0REYzQUQA","status":"read","timestamp":"1779923580","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 18:13:05
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI0Mjg1REVGQzA3NjM0REYzQUQA","status":"delivered","timestamp":"1779923580","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 18:14:06
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzFDOENGODQxMkQ4NUU3NTIyM0REQjY0NzcwNzhDMAA=","timestamp":"1779923642","text":{"body":"Jajajja"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 18:14:09
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI2QjU1QzE5QkI0RjVCNTdFMzcA","status":"sent","timestamp":"1779923645","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 18:14:10
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI2QjU1QzE5QkI0RjVCNTdFMzcA","status":"delivered","timestamp":"1779923646","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 18:14:11
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI2QjU1QzE5QkI0RjVCNTdFMzcA","status":"delivered","timestamp":"1779923646","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 18:21:09
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI2QjU1QzE5QkI0RjVCNTdFMzcA","status":"read","timestamp":"1779924066","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:19:27
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGBYzRUIwNzVBRTcyREY0N0NGN0VFRjBBAA==","timestamp":"1779927563","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:19:48
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGBYzRUIwQzQ4RTg3OUZGM0VEM0ZCNEMxAA==","timestamp":"1779927584","text":{"body":"UPN"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:22:00
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGBYzRUIwN0Y5NDFCMTM1NjNFMTNCQUYxAA==","timestamp":"1779927716","text":{"body":"inasistencias"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:27:34
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGBYzRUIwREE0NjFCQjg3RUE0QzE4NDE2AA==","timestamp":"1779928050","text":{"body":"Inasistencias"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:27:38
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI0N0M4RTY3QkE4M0Y3QTk0MTIA","status":"sent","timestamp":"1779928055","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:27:39
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI0N0M4RTY3QkE4M0Y3QTk0MTIA","status":"delivered","timestamp":"1779928055","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:27:46
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI0N0M4RTY3QkE4M0Y3QTk0MTIA","status":"read","timestamp":"1779928062","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:27:53
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGBYzRUIwQ0Y3M0M1MTNFREYxQUMxOTA5AA==","timestamp":"1779928070","text":{"body":"Alumnos"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:27:57
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI5QkFDRThGNjVEOTMwREMyQzkA","status":"sent","timestamp":"1779928073","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:27:58
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI5QkFDRThGNjVEOTMwREMyQzkA","status":"delivered","timestamp":"1779928073","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:27:59
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI5QkFDRThGNjVEOTMwREMyQzkA","status":"read","timestamp":"1779928074","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:28:18
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGBYzRUIwNkJFQ0RCNkZBNkFBNEE4ODA0AA==","timestamp":"1779928094","text":{"body":"Inasistencias"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:28:21
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIxMTYzOTRDMkE1NEU3Qjc0N0QA","status":"sent","timestamp":"1779928098","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:28:22
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIxMTYzOTRDMkE1NEU3Qjc0N0QA","status":"delivered","timestamp":"1779928098","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 19:28:23
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIxMTYzOTRDMkE1NEU3Qjc0N0QA","status":"read","timestamp":"1779928098","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:08:22
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0I5ODdCMjdCRkYwQkQxMkVFNkUxOTE3NEQyREFGMgA=","timestamp":"1779930498","text":{"body":"Sigues vivo?"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:08:26
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI3MkM3MjVFOURDODQwM0M2RkMA","status":"sent","timestamp":"1779930502","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:08:27
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI3MkM3MjVFOURDODQwM0M2RkMA","status":"delivered","timestamp":"1779930502","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:08:28
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI3MkM3MjVFOURDODQwM0M2RkMA","status":"read","timestamp":"1779930502","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:08:34
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0E2OTJCMDg4NkQ3MEVEMzFGREYyQkEzNUJCMzg2OQA=","timestamp":"1779930510","text":{"body":"Alumnos"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:08:37
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwQTFBRTg3QzFENTc2RTZDRUYA","status":"sent","timestamp":"1779930514","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:08:39
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwQTFBRTg3QzFENTc2RTZDRUYA","status":"read","timestamp":"1779930514","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:08:40
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwQTFBRTg3QzFENTc2RTZDRUYA","status":"delivered","timestamp":"1779930514","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:10:50
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzgwMTUyQjBERjY0QjQ5MzExNkY3MjdENzI5QzIwRgA=","timestamp":"1779930647","text":{"body":"Alumnos"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:10:54
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIzNDM1NzIzNkMxQjlDNkRBMTQA","status":"sent","timestamp":"1779930650","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:10:55
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIzNDM1NzIzNkMxQjlDNkRBMTQA","status":"read","timestamp":"1779930650","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:10:56
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIzNDM1NzIzNkMxQjlDNkRBMTQA","status":"delivered","timestamp":"1779930650","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:11:01
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIxMkI3NzcxMDNCOUE1NjM3OTAA","status":"sent","timestamp":"1779865306","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:11:13
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI5RjFFQkU4QjQ0QTgxODJGNzEA","status":"sent","timestamp":"1779930670","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:11:14
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI5RjFFQkU4QjQ0QTgxODJGNzEA","status":"read","timestamp":"1779930670","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:11:16
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI5RjFFQkU4QjQ0QTgxODJGNzEA","status":"delivered","timestamp":"1779930670","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:17:09
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"91953308158"}],"statuses":[{"id":"wamid.HBgLOTE5NTMzMDgxNTgVAgARGBIzMjg0MjAwMTQ4NkZCMUVBMzIA","status":"failed","timestamp":"1779931026","recipient_id":"91953308158","errors":[{"code":131026,"title":"Message undeliverable","message":"Message undeliverable","error_data":{"details":"Message Undeliverable."}}]}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:21:09
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzJFQjBBMjk1RDZEQTk4Mzk5QTFDMTQwODYxMDkwRQA=","timestamp":"1779931266","type":"contacts","contacts":[{"name":{"formatted_name":"Nivel A"},"phones":[{"phone":"+51 981 473 846","wa_id":"51981473846","type":"Celular"}]}]}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:21:12
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4MkY1NTdGQzdFQjM2MDZEQjIA","status":"sent","timestamp":"1779931269","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:21:13
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4MkY1NTdGQzdFQjM2MDZEQjIA","status":"delivered","timestamp":"1779931269","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:21:15
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4MkY1NTdGQzdFQjM2MDZEQjIA","status":"delivered","timestamp":"1779931269","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:21:21
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4MkY1NTdGQzdFQjM2MDZEQjIA","status":"read","timestamp":"1779931277","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:21:33
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"HDB"},"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"messages":[{"from":"51903599255","from_user_id":"PE.1211108197663615","id":"wamid.HBgLNTE5MDM1OTkyNTUVAgASGCBBQzdDMkE4NjJBN0Q1ODEzODNCRDRGQjZGMEJCNUIyNQA=","timestamp":"1779931287","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:21:40
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"statuses":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI0QUFFM0Y2QjEzMTU4QkMzODQA","status":"sent","timestamp":"1779931296","recipient_id":"51903599255","recipient_user_id":"PE.1211108197663615","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:21:41
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"statuses":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI0QUFFM0Y2QjEzMTU4QkMzODQA","status":"delivered","timestamp":"1779931296","recipient_id":"51903599255","recipient_user_id":"PE.1211108197663615","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:24:52
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"statuses":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBJDODIyQzRFMzlCMTg3QkU1ODYA","status":"sent","timestamp":"1779931488","recipient_id":"51903599255","recipient_user_id":"PE.1211108197663615","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-05-27 20:24:53
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"statuses":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBJDODIyQzRFMzlCMTg3QkU1ODYA","status":"delivered","timestamp":"1779931488","recipient_id":"51903599255","recipient_user_id":"PE.1211108197663615","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:21:04
+METODO: GET
+GET: {"hub_mode":"subscribe","hub_challenge":"77274563","hub_verify_token":"ProyectoUPN"}
+BODY: 
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:27:26
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGBYzRUIwNUM0MDYyOUNFOTQ2NTU2MUFBAA==","timestamp":"1781130440","text":{"body":"hola"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:30:50
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzMzMjNGNTAwNTJBMDg2QjkxNjYzRUZCMjdENEIwMgA=","timestamp":"1781130644","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:30:55
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4NTMzNkQ0MEE1NEFDNzIyQkYA","status":"sent","timestamp":"1781130651","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:30:57
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4NTMzNkQ0MEE1NEFDNzIyQkYA","status":"read","timestamp":"1781130652","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:30:59
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4NTMzNkQ0MEE1NEFDNzIyQkYA","status":"delivered","timestamp":"1781130652","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:31:15
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzU5NEEyQ0M5RTg5RjFFNUZBRDdDRjNFNTZGQUVBRQA=","timestamp":"1781130670","text":{"body":"Asistencia"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:31:19
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI3QTA2NzYzMUVERDI1MDhGOTYA","status":"sent","timestamp":"1781130675","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:31:21
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI3QTA2NzYzMUVERDI1MDhGOTYA","status":"read","timestamp":"1781130675","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:38:13
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzdDQjJGRDhBNDE2RTA1MjlDM0YzRjE4RDI3Q0EwQQA=","timestamp":"1781131090","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:38:17
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIzMDg3QzM3QzUyNjM4NTMzNTUA","status":"sent","timestamp":"1781131094","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:38:18
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIzMDg3QzM3QzUyNjM4NTMzNTUA","status":"read","timestamp":"1781131094","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:38:26
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzZCMDY1OUFDMEFGNTZEMkUyMjRFRUVEOUFFQzFBQgA=","timestamp":"1781131102","text":{"body":"Ppp"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:38:30
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJGOTE5RUI2RUM5Q0UyMTEzMTUA","status":"sent","timestamp":"1781131106","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:38:31
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJGOTE5RUI2RUM5Q0UyMTEzMTUA","status":"delivered","timestamp":"1781131106","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:38:33
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJGOTE5RUI2RUM5Q0UyMTEzMTUA","status":"read","timestamp":"1781131106","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:38:49
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzQxRDU3QzA2NTZDNUNGQjcxNEYyRjJDRDNDRjREMQA=","timestamp":"1781131125","text":{"body":"Inasistencias"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:38:53
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwMjhDNzVCM0UzMkREQzFERTUA","status":"sent","timestamp":"1781131129","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:38:54
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwMjhDNzVCM0UzMkREQzFERTUA","status":"read","timestamp":"1781131130","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:40:28
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQ0Q5NEM5QzI1N0I0NzE0NTFBNDY3MjIxOUM5RkEwMgA=","timestamp":"1781130994","text":{"body":"Alumnos"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:40:32
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI5QUJCNzM3NzRFQTNFODI0NTMA","status":"sent","timestamp":"1781131228","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:40:33
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI5QUJCNzM3NzRFQTNFODI0NTMA","status":"delivered","timestamp":"1781131228","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:40:34
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI5QUJCNzM3NzRFQTNFODI0NTMA","status":"delivered","timestamp":"1781131228","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:41:11
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI5QUJCNzM3NzRFQTNFODI0NTMA","status":"read","timestamp":"1781131267","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:42:54
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"Leo"},"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"messages":[{"from":"51902788276","from_user_id":"PE.1208865834554518","id":"wamid.HBgLNTE5MDI3ODgyNzYVAgASGCBBQzQwQTI1RDBEQ0EyNjJDNjYwOTBCQTJDRDcxNjNGQgA=","timestamp":"1781131013","text":{"body":"Asistencia"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:43:01
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIxQzYyMTE4ODNFNkJCMzQyRDkA","status":"sent","timestamp":"1781131375","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:43:02
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIxQzYyMTE4ODNFNkJCMzQyRDkA","status":"delivered","timestamp":"1781131375","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:43:03
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIxQzYyMTE4ODNFNkJCMzQyRDkA","status":"read","timestamp":"1781131375","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:43:05
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJGMDM3QzFBOTBBOTExRUM4QUMA","status":"sent","timestamp":"1781131378","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:43:06
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJGMDM3QzFBOTBBOTExRUM4QUMA","status":"read","timestamp":"1781131379","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:43:07
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51902788276","user_id":"PE.1208865834554518"}],"statuses":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJGMDM3QzFBOTBBOTExRUM4QUMA","status":"delivered","timestamp":"1781131379","recipient_id":"51902788276","recipient_user_id":"PE.1208865834554518","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:55:57
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"statuses":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI3NjVDRjFDOTE3QTdFOUREMDIA","status":"failed","timestamp":"1781132153","recipient_id":"51903599255","recipient_user_id":"PE.1211108197663615","errors":[{"code":131047,"title":"Re-engagement message","message":"Re-engagement message","error_data":{"details":"Message failed to send because more than 24 hours have passed since the customer last replied to this number."},"href":"https:\/\/developers.facebook.com\/docs\/whatsapp\/cloud-api\/support\/error-codes\/"}]}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:56:43
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"HDB"},"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"messages":[{"from":"51903599255","from_user_id":"PE.1211108197663615","id":"wamid.HBgLNTE5MDM1OTkyNTUVAgASGCBBQzdFNkVENTZFRDhFMUJBQjg5QkMzODVEN0E1NDk1QgA=","timestamp":"1781132199","text":{"body":"Hola"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:56:47
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"statuses":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI2NjA0RTc3RkZEMUIwRkJEMEIA","status":"sent","timestamp":"1781132203","recipient_id":"51903599255","recipient_user_id":"PE.1211108197663615","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:56:48
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"statuses":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI2NjA0RTc3RkZEMUIwRkJEMEIA","status":"delivered","timestamp":"1781132203","recipient_id":"51903599255","recipient_user_id":"PE.1211108197663615","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:57:01
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"HDB"},"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"messages":[{"from":"51903599255","from_user_id":"PE.1211108197663615","id":"wamid.HBgLNTE5MDM1OTkyNTUVAgASGCBBQ0I0RTcxNDFEMTNGNEEwOTRBQkFEQ0FEN0E5RjEwMQA=","timestamp":"1781132217","text":{"body":"ASISTENCIA"},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:57:05
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"statuses":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI2QkY1RkNFQ0NBMENBOTFDRUYA","status":"sent","timestamp":"1781132221","recipient_id":"51903599255","recipient_user_id":"PE.1211108197663615","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 17:57:06
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"statuses":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI2QkY1RkNFQ0NBMENBOTFDRUYA","status":"delivered","timestamp":"1781132221","recipient_id":"51903599255","recipient_user_id":"PE.1211108197663615","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 18:06:15
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"statuses":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI4NTFDNTdBREU1NDE3MjcxNTEA","status":"sent","timestamp":"1781132771","recipient_id":"51903599255","recipient_user_id":"PE.1211108197663615","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 18:06:16
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"statuses":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI4NTFDNTdBREU1NDE3MjcxNTEA","status":"delivered","timestamp":"1781132772","recipient_id":"51903599255","recipient_user_id":"PE.1211108197663615","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 18:06:56
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"profile":{"name":"HDB"},"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"messages":[{"from":"51903599255","from_user_id":"PE.1211108197663615","id":"wamid.HBgLNTE5MDM1OTkyNTUVAgASGCBBQzhENzlGQUFGQjlGRkZDRThCMUVCNEU4N0Y0QUYwOQA=","timestamp":"1781132812","text":{"body":"La falta es por salud."},"type":"text"}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 18:06:59
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"statuses":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI4OEM5RUQyQzk4QzYxOUFFNkIA","status":"sent","timestamp":"1781132816","recipient_id":"51903599255","recipient_user_id":"PE.1211108197663615","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------
+FECHA: 2026-06-10 18:07:00
+METODO: POST
+GET: []
+BODY: {"object":"whatsapp_business_account","entry":[{"id":"835347399239873","changes":[{"value":{"messaging_product":"whatsapp","metadata":{"display_phone_number":"51981473846","phone_number_id":"1199055176614455"},"contacts":[{"wa_id":"51903599255","user_id":"PE.1211108197663615"}],"statuses":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI4OEM5RUQyQzk4QzYxOUFFNkIA","status":"delivered","timestamp":"1781132816","recipient_id":"51903599255","recipient_user_id":"PE.1211108197663615","pricing":{"billable":false,"pricing_model":"PMP","category":"service","type":"free_customer_service"}}]},"field":"messages"}]}]}
+RUTA: C:\Users\LEONARDO\OneDrive\Escritorio\Asistencia Web con ChatBot\ChatBot
+-----------------------------

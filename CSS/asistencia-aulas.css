@@ -1,0 +1,386 @@
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    color: #5a5a5a;
+}
+
+.contenedor {
+    width: 92%;
+    max-width: 1250px;
+    margin: 40px auto;
+}
+
+.encabezado-modulo {
+    background: white;
+    padding: 22px;
+    border-radius: 8px;
+    border-top: 4px solid #800020;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.encabezado-modulo h2 {
+    color: #800020;
+    margin: 0 0 8px 0;
+}
+
+.encabezado-modulo p {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+button {
+    font-family: 'Inter', sans-serif;
+}
+
+.btn-principal {
+    background: #800020;
+    color: white;
+    border: 1px solid #800020;
+    border-radius: 6px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.btn-principal:hover {
+    background: #550116;
+    border-color: #550116;
+}
+
+#btn-nueva-aula {
+    min-width: 150px;
+}
+
+.btn-secundario {
+    background: #ffffff;
+    color: #5a5a5a;
+    border: 1px solid #b8b8b8;
+    border-radius: 6px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: all 0.25s ease;
+}
+
+.btn-secundario:hover {
+    background: #5a5a5a;
+    color: #ffffff;
+    border-color: #5a5a5a;
+}
+
+.panel-formulario,
+.panel-listado {
+    background: white;
+    padding: 22px;
+    border-radius: 8px;
+    border-top: 4px solid #800020;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+}
+
+.panel-formulario {
+    display: none;
+}
+
+.panel-formulario h3,
+.panel-listado h3 {
+    color: #800020;
+    margin-top: 0;
+}
+
+.grid-formulario {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    color: #800020;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+input,
+select {
+    padding: 10px;
+    border: 1px solid #800020;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #555;
+    background: white;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #550116;
+    box-shadow: 0 0 0 3px rgba(128, 0, 32, 0.12);
+}
+
+.acciones-formulario {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.barra-listado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+#buscar-aula {
+    width: 100%;
+    max-width: 400px;
+}
+
+.tabla-responsive {
+    overflow-x: auto;
+}
+
+.tabla-aulas {
+    width: 100%;
+    min-width: 1050px;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th {
+    background: #800020;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 12px;
+}
+
+th,
+td {
+    text-align: center;
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    font-size: 14px;
+}
+
+tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+tbody tr:hover {
+    background: #eeeeee;
+}
+
+.mensaje {
+    color: #777;
+    font-style: italic;
+    text-align: center;
+}
+
+.subtexto {
+    color: #5a5a5a;
+    font-size: 12px;
+}
+
+.barra-asistencia {
+    width: 100px;
+    height: 7px;
+    background: #ddd;
+    border-radius: 4px;
+    display: inline-block;
+    margin-right: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.relleno {
+    height: 100%;
+    background: #800020;
+    border-radius: 4px;
+    transition: width 0.3s ease-in-out;
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: lowercase;
+}
+
+.badge-activo {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.badge-inactivo {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.badge-disponible {
+    background: #dcfce7;
+    color: #166534;
+}
+
+.badge-regular {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.badge-lleno {
+    background: #ffedd5;
+    color: #9a3412;
+}
+
+.badge-exceso {
+    background: #fee2e2;
+    color: #991b1b;
+}
+
+.badge-sin-alumnos {
+    background: #e5e7eb;
+    color: #374151;
+}
+
+.acciones-columna {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.btn-accion {
+    background: #ffffff;
+    color: #800020;
+    border: 1px solid #800020;
+    border-radius: 20px;
+    padding: 7px 13px;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    min-width: 82px;
+    transition: all 0.25s ease;
+}
+
+.btn-accion:hover {
+    background: #800020;
+    color: #ffffff;
+}
+
+.btn-editar {
+    color: #800020;
+    border-color: #800020;
+}
+
+.btn-editar:hover {
+    background: #800020;
+    color: #ffffff;
+}
+
+.btn-detalles {
+    color: #5a5a5a;
+    border-color: #5a5a5a;
+}
+
+.btn-detalles:hover {
+    background: #5a5a5a;
+    color: #ffffff;
+}
+
+.btn-estado {
+    color: #991b1b;
+    border-color: #991b1b;
+}
+
+.btn-estado:hover {
+    background: #991b1b;
+    color: #ffffff;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal-content {
+    background: white;
+    padding: 24px;
+    border-radius: 10px;
+    width: 320px;
+    text-align: center;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.25);
+}
+
+#modal-icono {
+    font-size: 38px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+#modal-mensaje {
+    color: #555;
+    font-size: 15px;
+}
+
+@media (max-width: 900px) {
+    .encabezado-modulo,
+    .barra-listado {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .grid-formulario {
+        grid-template-columns: 1fr;
+    }
+
+    #buscar-aula {
+        max-width: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .contenedor {
+        width: 96%;
+        margin: 25px auto;
+    }
+
+    .encabezado-modulo,
+    .panel-formulario,
+    .panel-listado {
+        padding: 16px;
+    }
+
+    th,
+    td {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .btn-accion {
+        min-width: 75px;
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+}

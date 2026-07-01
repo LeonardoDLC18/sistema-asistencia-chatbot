@@ -1,0 +1,245 @@
+/* 🎨 Estilos Generales */
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f4f4;  /* Gris claro para mejor contraste */
+    margin: 0;
+    padding: 0;
+    color: #5a5a5a; /* Plomo oscuro para los textos */
+}
+
+/* Contenedor Principal */
+.contenedor {
+    width: 85%;
+    margin: 20px auto;
+    max-width: 1200px; /* Evita que en pantallas muy grandes se expanda demasiado */
+}
+
+/* Tarjetas */
+.tarjetas {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    flex-wrap: wrap; /* Permite que las tarjetas se ajusten en pantallas pequeñas */
+}
+
+.tarjeta {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    flex: 1;
+    margin: 0 10px;
+    color: #800020; /* Color vino para los textos */
+    border-top: 4px solid #800020; /* Detalle superior en vino */
+    min-width: 280px; /* Evita que se hagan demasiado pequeñas */
+    max-width: 320px; /* Evita que sean demasiado grandes */
+}
+
+.tarjeta h3 {
+    color: #5a5a5a; /* Plomo oscuro */
+    font-weight: bold;
+}
+
+.tarjeta .valor {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #800020; /* Destacado en vino */
+}
+
+/* Contenedor de dos columnas */
+.fila {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px; /* Espaciado entre las columnas */
+}
+
+/* Ajustar el tamaño de cada columna */
+.estadisticas, .registros {
+    width: 48%; /* Ajustado para dar margen en pantallas más grandes */
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    min-width: 200px; /* Para evitar que se colapsen en pantallas muy pequeñas */
+}
+
+/* 📊 Contenedor del gráfico */
+.grafico {
+    display: flex;
+    align-items: flex-end;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    height: 300px;
+    overflow-x: auto;
+    position: relative;
+}
+
+/* Líneas de referencia del gráfico */
+.grafico::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: repeating-linear-gradient(
+        to bottom,
+        transparent 0px,
+        transparent 47px,
+        #ddd 48px
+    );
+    z-index: -1;
+}
+
+/* 📊 Contenedor de todas las barras */
+.contenedor-barras {
+    display: flex;
+    gap: 15px;
+    padding-left: 50px;
+}
+
+/* Contenedor de cada barra con etiqueta */
+.barras {
+    display: flex;
+    flex-direction: column-reverse; /* 📌 Voltea la dirección de la columna */
+    align-items: center; /* 📌 Centra el contenido */
+}
+
+
+/* 📊 Barras individuales */
+.barra {
+    width: 50px;
+    background: #800020; /* Color vino */
+    border-radius: 5px 5px 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end; /* 📌 Ahora el porcentaje se mantiene en la parte superior */
+    position: relative;
+    transition: height 0.5s ease;
+}
+
+/* 📊 Nombre del aula (ahora encima de la barra) */
+.barras .nombre-aula {
+    font-size: 14px;
+    font-weight: bold;
+    color: #5a5a5a;
+    margin-bottom: 5px;
+}
+
+/* Etiquetas debajo de las barras */
+.barras span {
+    margin-top: 5px;
+    font-size: 12px;
+    color: #5a5a5a;
+}
+
+/* 📊 Texto del porcentaje dentro de la barra */
+.barra .porcentaje {
+    font-size: 14px;
+    font-weight: bold;
+    color: white;
+    position: absolute;
+    top: 5px; /* 📌 Mantener el porcentaje arriba */
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* 📊 Etiqueta debajo de cada barra */
+.etiqueta {
+    margin-top: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* 📊 Si la barra es pequeña, mostrar el porcentaje fuera */
+.barra.pequena .porcentaje {
+    color: black;
+    top: -20px;
+}
+
+/* Etiquetas del eje Y */
+.eje-y {
+    position: absolute;
+    left: 10px;
+    bottom: 0;
+    font-size: 12px;
+    color: #5a5a5a;
+}
+
+.eje-y span {
+    display: block;
+    height: 50px; /* Ajusta la distancia entre etiquetas */
+}
+
+/* Registros Recientes */
+.registros {
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    overflow-y: auto;
+    max-height: 420px;
+}
+
+/* Registros */
+.registro {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.registro p {
+    margin: 0;
+}
+
+/* 📱 RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .contenedor {
+        width: 95%; /* Usa más espacio en pantallas pequeñas */
+    }
+
+    .tarjetas {
+        flex-direction: column; /* Apila las tarjetas en dispositivos pequeños */
+        align-items: center;
+    }
+
+    .tarjeta {
+        width: 90%;
+        margin-bottom: 10px; /* Espacio entre tarjetas */
+    }
+
+    .fila {
+        flex-direction: column; /* Apila estadísticas y registros en móviles */
+    }
+
+    .estadisticas, .registros {
+        width: 100%; /* Se expanden en móviles */
+    }
+
+    .grafico {
+        padding: 10px;
+        height: auto; /* Permite que el gráfico se ajuste dinámicamente */
+    }
+
+    .barra {
+        width: 30px; /* Reduce el tamaño de las barras en móviles */
+    }
+}
+
+@media (max-width: 480px) {
+    .tarjeta {
+        width: 100%;
+    }
+
+    .barra {
+        width: 25px;
+    }
+
+    .registro {
+        flex-direction: column; /* Hace que los registros sean más fáciles de leer */
+        align-items: center;
+    }
+}

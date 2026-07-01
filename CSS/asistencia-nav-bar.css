@@ -1,0 +1,144 @@
+/* 🔝 Barra de Navegación */
+.navbar {
+    background: white;  /* Fondo vino */
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #800020; /* Línea inferior en plomo oscuro */
+}
+
+.navbar h1 {
+    color: #800020;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* 📌 Contenido a la izquierda */
+.navbar-left {
+    display: flex;
+    align-items: center;
+}
+
+/* 🕘 Icono de la barra */
+.icono {
+    font-size: 1.5rem;
+    margin-right: 10px;
+    color: #800020;
+}
+
+/* 📌 Enlaces de navegación */
+.nav-links a {
+    color: #800020;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    transition: color 0.3s ease-in-out, border-bottom 0.1s ease-in-out;
+    padding-bottom: 5px;
+}
+
+/* 🎯 Efecto al pasar el mouse */
+.nav-links a:hover {
+    color: #550116;
+    border-bottom: 2px solid #550116;
+}
+
+/* 🔥 Enlace activo */
+.active {
+    border-bottom: 2px solid #550116;
+}
+
+/* ===== Dropdown Huellero ===== */
+.nav-item { position: relative; display: inline-block; }
+.nav-item .nav-link {
+color: #800020; text-decoration: none; font-weight: bold; padding-bottom: 5px;
+display: inline-flex; align-items: center; gap: 6px;
+}
+.nav-item .nav-link:hover { color: #550116; border-bottom: 2px solid #550116; }
+.caret { font-size: .9rem; }
+
+.dropdown {
+display: none;
+position: absolute; top: 100%; right: 0;
+background: #fff;
+border: 1px solid #80002022;
+border-top: 2px solid #800020;
+border-radius: 6px;
+min-width: 220px;
+padding: 6px 0;
+box-shadow: 0 8px 20px rgba(0,0,0,.08);
+z-index: 999;
+}
+.has-dropdown:hover .dropdown { display: block; } /* desktop hover */
+
+.dropdown-link {
+display: block;
+padding: 10px 14px;
+color: #800020;
+text-decoration: none;
+font-weight: 600;
+}
+.dropdown-link:hover {
+background: #f7eef2;
+color: #550116;
+}
+.dropdown-link.active {
+background: #f0e6ea;
+border-left: 3px solid #800020;
+}
+
+/* 📱 RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .nav-links {
+        display: none; /* Oculta los enlaces en móviles */
+        flex-direction: column;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        background: white;
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        border-bottom: 3px solid #800020;
+    }
+
+    .nav-links a {
+        padding: 15px 0;
+        margin: 0;
+        display: block;
+    }
+
+    /* Botón de menú hamburguesa */
+    .menu-toggle {
+        display: block;
+        font-size: 24px;
+        cursor: pointer;
+        color: #800020;
+    }
+
+    .nav-active {
+        display: flex;
+    }
+
+    
+    .has-dropdown { width: 100%; }
+    .dropdown {
+        position: static; /* dentro del flujo del menú */
+        display: none;
+        border: none; border-top: 1px dashed #80002033;
+        box-shadow: none; padding: 4px 0 8px;
+    }
+    .has-dropdown.open .dropdown { display: block; }
+    .dropdown-link { padding-left: 24px; }
+}
+
+/* Ocultar menú hamburguesa en pantallas grandes */
+@media (min-width: 769px) {
+    .menu-toggle {
+        display: none;
+    }
+}

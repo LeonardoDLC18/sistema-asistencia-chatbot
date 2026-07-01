@@ -1,0 +1,91 @@
+/* CSS/biometrico-feriados.css */
+/* Estilo alineado con tus páginas (vino #800020, contenedor blanco) */
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+    color: #5a5a5a;
+  }
+  
+  .contenedor {
+    width: 90%;
+    max-width: 1200px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 4px 6px rgba(0,0,0,.1);
+    border-top: 4px solid #800020;
+  }
+  
+  /* Encabezado */
+  .encabezado { display: flex; align-items: center; gap: 10px; }
+  h2 { margin: 0; color: #800020; }
+  .volver {
+    background: none; border: none; font-size: 20px; cursor: pointer;
+    color: #800020; transition: color .2s ease-in-out;
+  }
+  .volver:hover { color: #5a5a5a; }
+  
+  /* Panel */
+  .panel {
+    background: white;
+    padding: 16px;
+    border-radius: 10px;
+    margin: 20px 0;
+    box-shadow: 0 2px 4px rgba(0,0,0,.06);
+    border: 1px solid #ddd;
+  }
+  .panel h3 { margin: 0 0 10px; color: #800020; }
+  .muted { font-size: 14px; color: #777; }
+  
+  /* Filtros / formulario */
+  .filtros {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) auto;
+    gap: 12px;
+    align-items: end;
+  }
+  .campo { display: flex; flex-direction: column; gap: 6px; }
+  .campo label { font-weight: 600; color: #800020; }
+  .campo input[type="date"], .campo input[type="number"], .campo input[type="text"] {
+    padding: 10px; border: 1px solid #800020; border-radius: 5px; background: #fff; color: #5a5a5a;
+  }
+  .campo.flex2 { grid-column: span 2; }
+  
+  .acciones { display: flex; gap: 8px; }
+  
+  /* Botones */
+  .btn-principal {
+    background: #800020; color: #fff; border: none; border-radius: 5px;
+    padding: 10px 14px; font-weight: bold; cursor: pointer; transition: opacity .2s;
+  }
+  .btn-principal:hover { opacity: .95; }
+  .btn-secundario {
+    background: #fff; color: #800020; border: 1px solid #800020; border-radius: 5px;
+    padding: 10px 14px; font-weight: 700; cursor: pointer;
+  }
+  .btn-secundario:hover { background: #f7eef2; }
+  
+  /* Tabla */
+  .table-wrap { width: 100%; overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; margin-top: 10px; border: 1px solid #ddd; }
+  th, td { padding: 10px; border-bottom: 1px solid #eee; text-align: left; }
+  th { background: #800020; color: #fff; text-align: left; }
+  tbody tr:nth-child(even) { background: #f9f9f9; }
+  .right { text-align: right; }
+  
+  .btn-eliminar {
+    background: #991b1b; border: 1px solid #991b1b; color: #fff;
+    padding: 6px 10px; border-radius: 6px; cursor: pointer;
+  }
+  .btn-eliminar:hover { filter: brightness(.95); }
+  
+  @media (max-width: 1000px) {
+    .filtros {
+      grid-template-columns: 1fr 1fr;
+    }
+    .acciones { grid-column: span 2; }
+  }
+  

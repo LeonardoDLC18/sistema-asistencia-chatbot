@@ -1,0 +1,93 @@
+<?php
+    $rolesPermitidos = [1, 3];
+    require '../Autenticacion/verificar-sesion.php';
+    
+    // 🔍 Verificar si existe el ID del profesor
+    if (!isset($_SESSION['id_profesor'])) {
+        die("❌ Error: No se encontró el ID del profesor en la sesión.");
+    }
+    
+    $id_Profesor = $_SESSION['id_profesor'];    
+?>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Asistencia</title>
+    <link rel="stylesheet" href="../CSS/asistencia-registro.css">
+    <link rel="stylesheet" href="../CSS/asistencia-nav-bar.css">
+    <script src="../JS/asistencia-registro.js" defer></script>
+
+    <!-- Favicon NA -->
+    <link  rel= "apple-touch-icon"  tamaños= "57x57"  href= "../IMGS/favicon/apple-icon-57x57.png" > 
+    <link  rel= "apple-touch-icon"  tamaños= "60x60"  href= "../IMGS/favicon/apple-icon-60x60.png" > 
+    <link  rel= "apple-touch-icon"  tamaños= "72x72"  href= "../IMGS/favicon/apple-icon-72x72.png" > 
+    <link  rel= "apple-touch-icon"  tamaños= "76x76"  href= "../IMGS/favicon/apple-icon-76x76.png" > 
+    <link  rel= "apple-touch-icon"  tamaños= "114x114"  href= "../IMGS/favicon/apple-icon-114x114.png" > 
+    <link  rel= "apple-touch-icon"  tamaños= "120x120"  href= "../IMGS/favicon/apple-icon-120x120.png" > 
+    <link  rel= "apple-touch-icon"  tamaños = "144x144"  href = "../IMGS/favicon/apple-icon-144x144.png" > 
+    <link  rel= "apple-touch-icon"  tamaños= "152x152"  href= "../IMGS/favicon/apple-icon-152x152.png" > 
+    <link  rel= "apple-touch-icon"  tamaños= "180x180"  href= "../IMGS/favicon/apple-icon-180x180.png" > 
+    <link  rel= "icon"  tipo= "image/png"  tamaños= "192x192"   href= "../IMGS/favicon/android-icon-192x192.png" > 
+    <link  rel= "icon"  tipo= "image/png"  tamaños= "32x32"  href= "../IMGS/favicon/favicon-32x32.png" > 
+    <link  rel= "icono"  tipo= "imagen/png"  tamaños= "96x96"  href= "../IMGS/favicon/favicon-96x96.png" > 
+    <link  rel= "icono"  tipo= "imagen/png"  tamaños= "16x16"  href= "../IMGS/favicon/favicon-16x16.png" > 
+    <link  rel= "manifiesto"  href= "../IMGS/favicon/manifiesto.json" > 
+    <meta  nombre= "msapplication-TileColor"  contenido= "#ffffff" > 
+    <meta  nombre= "msapplication-TileImage"  contenido= "../IMGS/favicon/ms-icon-144x144.png" > 
+    <meta  nombre= "theme-color"  contenido= "#ffffff" >
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="cerrar-sesion">
+        <a href="../Autenticacion/logout.php">Cerrar sesión</a>
+    </div>
+
+    <!-- 📌 Contenedor Principal -->
+    <div class="contenedor">
+        <h2>Registrar Asistencia</h2>
+        <p>Seleccione un aula y registre la asistencia de los estudiantes</p>
+
+        <!-- 📋 Selección de Aula -->
+        <div class="formulario">
+            <label for="select-aula">Aula:</label>
+            <select id="select-aula">
+                <option value="">Cargando aulas...</option>
+            </select>
+
+            <button id="cargar-alumnos" type="button">Cargar Alumnos</button>
+        </div>
+
+        <!-- 📌 Lista de Estudiantes -->
+        <div class="lista-alumnos">
+            <h3>Lista de Estudiantes</h3>
+            <form id="form-asistencia">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Alumno</th>
+                            <th>Estado</th>
+                            <th>Observaciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-alumnos">
+                        <tr><td colspan="3" class="mensaje">Seleccione un aula para ver los estudiantes</td></tr>
+                    </tbody>
+                </table>
+                <button type="submit">Guardar Registro de Asistencia</button>
+            </form>
+        </div>
+
+        <!-- 📌 Modal de Confirmación -->
+        <div id="modal" class="modal">
+            <div class="modal-content">
+                <span id="modal-icono"></span>
+                <p id="modal-mensaje"></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

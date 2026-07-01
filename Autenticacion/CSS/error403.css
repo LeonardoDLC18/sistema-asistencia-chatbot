@@ -1,0 +1,33 @@
+/* 🎨 Estilos Generales */
+body {
+    font-family: 'Inter', sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* 📌 Contenedor */
+.container {
+    max-width: 450px;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* 🚫 Título */
+h1 {
+    color: #D32F2F; /* Rojo */
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* 📜 Mensaje */
+p {
+    font-size: 16px;
+    color: #666;
+}

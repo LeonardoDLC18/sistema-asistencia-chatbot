@@ -1,0 +1,913 @@
+FECHA: 2026-05-27 04:32:58
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, recibimos tu mensaje: "Dime que siii :(((". Escribe una opción: asistencia, pensión o matrícula.
+HTTP CODE: 0
+RESPUESTA META: 
+ERROR CURL: SSL certificate problem: unable to get local issuer certificate
+-----------------------------
+FECHA: 2026-05-27 04:33:55
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A
+HTTP CODE: 0
+RESPUESTA META: 
+ERROR CURL: SSL certificate problem: unable to get local issuer certificate
+-----------------------------
+FECHA: 2026-05-27 04:38:28
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A
+HTTP CODE: 0
+RESPUESTA META: 
+ERROR CURL: SSL certificate problem: unable to get local issuer certificate
+-----------------------------
+FECHA: 2026-05-27 04:39:16
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A
+HTTP CODE: 0
+RESPUESTA META: 
+ERROR CURL: SSL certificate problem: unable to get local issuer certificate
+-----------------------------
+FECHA: 2026-05-27 04:39:30
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A
+HTTP CODE: 0
+RESPUESTA META: 
+ERROR CURL: SSL certificate problem: unable to get local issuer certificate
+-----------------------------
+FECHA: 2026-05-27 04:42:57
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A
+HTTP CODE: 403
+RESPUESTA META: {"error":{"message":"(#131005) Access denied","code":131005,"type":"OAuthException","error_data":{"messaging_product":"whatsapp","details":"There was a problem with the access token or permissions you are using for the API call."},"fbtrace_id":"AKqiNmNQPj1tzkobfK3bF5y"}}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 04:43:48
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A
+HTTP CODE: 403
+RESPUESTA META: {"error":{"message":"(#131005) Access denied","code":131005,"type":"OAuthException","error_data":{"messaging_product":"whatsapp","details":"There was a problem with the access token or permissions you are using for the API call."},"fbtrace_id":"A8PMjiwLsSSZr4nK11ms1M5"}}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 04:47:39
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A
+HTTP CODE: 200
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwNUM1NDU4RkQ5OTVEQTcyQTAA"}]}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 04:50:23
+TIPO ENVIO: template
+TELEFONO DESTINO: 51902788276
+CONTENIDO: 3p_direct_integration_test_template
+HTTP CODE: 200
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI1QjhCRjYwQjc4NUEzMEU0QzAA","message_status":"accepted"}]}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 05:20:53
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, recibimos tu mensaje: "Funcionas?". Escribe una opción: asistencia, pensión o matrícula.
+HTTP CODE: 200
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJBNEM5RUJEMDhFOEEyREQxMTQA"}]}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 05:21:09
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, recibimos tu mensaje: "xd". Escribe una opción: asistencia, pensión o matrícula.
+HTTP CODE: 200
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI3MjVGNTZBMjQxRjI2MjlGRDMA"}]}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 05:21:14
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, recibimos tu mensaje: "Llala". Escribe una opción: asistencia, pensión o matrícula.
+HTTP CODE: 200
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIzOTZERTUzQ0ZBRkY4MzA1OUMA"}]}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 05:21:19
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, recibimos tu mensaje: "Ppapapapap". Escribe una opción: asistencia, pensión o matrícula.
+HTTP CODE: 200
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJENDNENzNGQjRCNTdFNjU1QUYA"}]}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 05:22:09
+TIPO ENVIO: template
+TELEFONO DESTINO: 51902788276
+CONTENIDO: 3p_direct_integration_test_template
+HTTP CODE: 200
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIyOEMzNTZEQTNGNzU5MDk4NkIA","message_status":"accepted"}]}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 06:02:48
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A
+HTTP CODE: 401
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AzSzOUgu32HAvgaNas2P-ob"}}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 06:03:38
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A
+HTTP CODE: 401
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"A-3zfrdaO-kKng4BDodsZwU"}}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 06:03:41
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A
+HTTP CODE: 401
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"ARqWfnn9Bphcqu-H214G-w0"}}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 06:03:44
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A
+HTTP CODE: 401
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"ATk0gbNIIh1KaHEAvxIWUwV"}}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 06:03:54
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A
+HTTP CODE: 401
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AZ0qYktCQjaJfuolEjewnzH"}}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 06:04:50
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A
+HTTP CODE: 200
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwMUY0MzgxMjc0QkNFMEJGOUMA"}]}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 06:14:41
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A. Puedes escribir: asistencia, pensión o matrícula.
+HTTP CODE: 200
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI0MUY1QkZDMkVBMkRGMDM1RkYA"}]}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 06:31:43
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, recibimos tu mensaje: "Aún funcionas?". Escribe una opción: asistencia, pensión o matrícula.
+HTTP CODE: 200
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4NzY5QzNENTFDMDY3QjQwMTUA"}]}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 06:31:51
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, recibimos tu mensaje: "Parece que siii". Escribe una opción: asistencia, pensión o matrícula.
+HTTP CODE: 200
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJFMUJDNjFDNTlBRUY4MTY1NTQA"}]}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 17:14:46
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A. Puedes escribir: asistencia, pensión o matrícula.
+HTTP CODE: 401
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"ATWN9koiMK16mn-4JV9d8t3"}}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 17:26:58
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, recibimos tu mensaje: "Funciona". Escribe una opción: asistencia, pensión o matrícula.
+HTTP CODE: 401
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"Ah_od1Jd_-qfUVPV-7E-cb4"}}
+ERROR CURL: 
+-----------------------------
+FECHA: 2026-05-27 17:28:39
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Leo, soy el chatbot de Nivel A. Puedes escribir: asistencia, pensión o matrícula.
+HTTP CODE: 401
+OK: NO
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AHBIpLxYLkwlILNZEFR8mtv"}}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.147233
+-----------------------------
+FECHA: 2026-05-27 17:37:04
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, soy el chatbot de Nivel A.
+
+Alumnos vinculados:
+1. Alfonso Bernardo Ugarte Alaya - 4° SECUNDARIA B
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 401
+OK: NO
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"ALEtQ-zxFS2plvfH6o0HWcW"}}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.14236
+-----------------------------
+FECHA: 2026-05-27 17:39:23
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, no logré identificar tu consulta.
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 401
+OK: NO
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"Ah8hIeSAckm8iL0azPNlgwI"}}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.148172
+-----------------------------
+FECHA: 2026-05-27 17:42:49
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, soy el chatbot de Nivel A.
+
+Alumnos vinculados:
+1. Alfonso Bernardo Ugarte Alaya - 4° SECUNDARIA B
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4NTk5NDM3RjExQUZGMTk1QTUA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.729785
+-----------------------------
+FECHA: 2026-05-27 17:43:02
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, aún no se encontraron registros de asistencia para tus alumnos vinculados.
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJBOTVBOUQzNjBEMkU0RDdCMEMA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.505945
+-----------------------------
+FECHA: 2026-05-27 17:43:14
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Estos son los alumnos vinculados a tu número:
+
+1. Alfonso Bernardo Ugarte Alaya - 4° SECUNDARIA B
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwQTg0QjI3MTgyNjRDNjZFNEUA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.509242
+-----------------------------
+FECHA: 2026-05-27 17:43:26
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, no se encontraron inasistencias o tardanzas recientes de tus alumnos vinculados.
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJFMEIyQzM4Rjc4MUMwMkE3MzQA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.512771
+-----------------------------
+FECHA: 2026-05-27 17:45:21
+TIPO ENVIO: text
+TELEFONO DESTINO: 51921287226
+CONTENIDO: Hola, recibimos tu mensaje. Sin embargo, este número no se encuentra registrado como apoderado.
+
+Por favor comunícate con secretaría para actualizar tu número de WhatsApp.
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51921287226","wa_id":"51921287226"}],"messages":[{"id":"wamid.HBgLNTE5MjEyODcyMjYVAgARGBIzMDY4RDdDNTQ1QjVGNzMyMzIA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.755581
+-----------------------------
+FECHA: 2026-05-27 18:10:42
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, soy el chatbot de Nivel A.
+
+Alumnos vinculados:
+1. Alfonso Bernardo Ugarte Alaya - 4° SECUNDARIA B
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJGNjAzMkJGNzYyM0IwODUyODMA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.84014
+-----------------------------
+FECHA: 2026-05-27 18:13:02
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, no logré identificar tu consulta.
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI0Mjg1REVGQzA3NjM0REYzQUQA"}]}
+ERROR CURL: 
+PRIMARY IP: 57.144.246.141
+TOTAL TIME: 0.656787
+-----------------------------
+FECHA: 2026-05-27 18:14:07
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, no logré identificar tu consulta.
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI2QjU1QzE5QkI0RjVCNTdFMzcA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.524298
+-----------------------------
+FECHA: 2026-05-27 19:19:28
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, soy el chatbot de Nivel A.
+
+Alumnos vinculados:
+1. Alfonso Bernardo Ugarte Alaya - 4° SECUNDARIA B
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 401
+OK: NO
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AA8uMN-K1qK3Q41-km0e0nT"}}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.450295
+-----------------------------
+FECHA: 2026-05-27 19:19:49
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, no logré identificar tu consulta.
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 401
+OK: NO
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AVf4QT6hLtDKsAIO5UENWl4"}}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.150761
+-----------------------------
+FECHA: 2026-05-27 19:21:08
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Estimado(a) Hector De la cruz, le informamos que el estudiante Alfonso Bernardo Ugarte Alaya registra inasistencia el día 27/05/2026 en el aula 4° SECUNDARIA B.
+
+Atentamente,
+Nivel A
+HTTP CODE: 401
+OK: NO
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AXlGEFjmaibf8MM9zACa2nb"}}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.160611
+-----------------------------
+FECHA: 2026-05-27 19:22:02
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, estos son los últimos registros de inasistencia o tardanza:
+
+• Alfonso Bernardo Ugarte Alaya
+  Aula: 4° SECUNDARIA B
+  Fecha: 27/05/2026
+  Estado: Ausente
+
+Nivel A
+HTTP CODE: 401
+OK: NO
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"A5i_C5XJwq2yOH-VnZsdmAK"}}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.149935
+-----------------------------
+FECHA: 2026-05-27 19:27:37
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, estos son los últimos registros de inasistencia o tardanza:
+
+• Alfonso Bernardo Ugarte Alaya
+  Aula: 4° SECUNDARIA B
+  Fecha: 27/05/2026
+  Estado: Ausente
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI0N0M4RTY3QkE4M0Y3QTk0MTIA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.997691
+-----------------------------
+FECHA: 2026-05-27 19:27:55
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Estos son los alumnos vinculados a tu número:
+
+1. Alfonso Bernardo Ugarte Alaya - 4° SECUNDARIA B
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI5QkFDRThGNjVEOTMwREMyQzkA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.668646
+-----------------------------
+FECHA: 2026-05-27 19:28:20
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, estos son los últimos registros de inasistencia o tardanza:
+
+• Alfonso Bernardo Ugarte Alaya
+  Aula: 4° SECUNDARIA B
+  Fecha: 27/05/2026
+  Estado: Ausente
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIxMTYzOTRDMkE1NEU3Qjc0N0QA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.513474
+-----------------------------
+FECHA: 2026-05-27 20:08:24
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, no logré identificar tu consulta.
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI3MkM3MjVFOURDODQwM0M2RkMA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.683708
+-----------------------------
+FECHA: 2026-05-27 20:08:36
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Estos son los alumnos vinculados a tu número:
+
+1. Alfonso Bernardo Ugarte Alaya - 4° SECUNDARIA B
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwQTFBRTg3QzFENTc2RTZDRUYA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.776565
+-----------------------------
+FECHA: 2026-05-27 20:10:52
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Estos son los alumnos vinculados a tu número:
+
+1. Juana Luna Larco Herrera - 5° SECUNDARIA B
+2. Alfonso Bernardo Ugarte Alaya - 4° SECUNDARIA B
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIzNDM1NzIzNkMxQjlDNkRBMTQA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.624148
+-----------------------------
+FECHA: 2026-05-27 20:11:12
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Estimado(a) Hector De la cruz, le informamos que el estudiante Juana Luna Larco Herrera registra inasistencia el día 27/05/2026 en el aula 5° SECUNDARIA B.
+
+Atentamente,
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI5RjFFQkU4QjQ0QTgxODJGNzEA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.580446
+-----------------------------
+FECHA: 2026-05-27 20:17:06
+TIPO ENVIO: text
+TELEFONO DESTINO: 91953308158
+CONTENIDO: Estimado(a) Benjamin De la cruz, le informamos que el estudiante Mini Benji De la cruz Huamani registra inasistencia el día 27/05/2026 en el aula 4° INICIAL B.
+
+Atentamente,
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"91953308158","wa_id":"91953308158"}],"messages":[{"id":"wamid.HBgLOTE5NTMzMDgxNTgVAgARGBIzMjg0MjAwMTQ4NkZCMUVBMzIA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 1.077188
+-----------------------------
+FECHA: 2026-05-27 20:21:11
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, no logré identificar tu consulta.
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4MkY1NTdGQzdFQjM2MDZEQjIA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.548098
+-----------------------------
+FECHA: 2026-05-27 20:21:35
+TIPO ENVIO: text
+TELEFONO DESTINO: 51903599255
+CONTENIDO: Hola, recibimos tu mensaje. Sin embargo, este número no se encuentra registrado como apoderado.
+
+Por favor comunícate con secretaría para actualizar tu número de WhatsApp.
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51903599255","wa_id":"51903599255"}],"messages":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI0QUFFM0Y2QjEzMTU4QkMzODQA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.833473
+-----------------------------
+FECHA: 2026-05-27 20:24:50
+TIPO ENVIO: text
+TELEFONO DESTINO: 51903599255
+CONTENIDO: Estimado(a) Hector De la cruz, le informamos que el estudiante BENJAMIN  DE LA CRUZ HUAMANI registra inasistencia el día 27/05/2026 en el aula 4° SECUNDARIA A.
+
+Atentamente,
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51903599255","wa_id":"51903599255"}],"messages":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBJDODIyQzRFMzlCMTg3QkU1ODYA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.57182
+-----------------------------
+FECHA: 2026-06-10 17:27:28
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, soy el chatbot de Nivel A.
+
+Alumnos vinculados:
+1. Juana Luna Larco Herrera - 5° SECUNDARIA B
+2. Alfonso Bernardo Ugarte Alaya - 4° SECUNDARIA B
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 401
+OK: NO
+RESPUESTA META: {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"Ay0GFohO62wWFASz5UokBNE"}}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.400958
+-----------------------------
+FECHA: 2026-06-10 17:30:53
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, soy el chatbot de Nivel A.
+
+Alumnos vinculados:
+1. Juana Luna Larco Herrera - 5° SECUNDARIA B
+2. Alfonso Bernardo Ugarte Alaya - 4° SECUNDARIA B
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI4NTMzNkQ0MEE1NEFDNzIyQkYA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 1.222511
+-----------------------------
+FECHA: 2026-06-10 17:31:17
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, estos son los últimos registros de asistencia:
+
+• Juana Luna Larco Herrera
+  Aula: 5° SECUNDARIA B
+  Fecha: 27/05/2026
+  Estado: Ausente
+
+• Alfonso Bernardo Ugarte Alaya
+  Aula: 4° SECUNDARIA B
+  Fecha: 27/05/2026
+  Estado: Ausente
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI3QTA2NzYzMUVERDI1MDhGOTYA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.671947
+-----------------------------
+FECHA: 2026-06-10 17:38:15
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, soy el chatbot de Nivel A.
+
+Alumnos vinculados:
+1. Juana Luna Larco Herrera - 5° SECUNDARIA B
+2. Alfonso Bernardo Ugarte Alaya - 4° SECUNDARIA B
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIzMDg3QzM3QzUyNjM4NTMzNTUA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.853945
+-----------------------------
+FECHA: 2026-06-10 17:38:28
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, no logré identificar tu consulta.
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJGOTE5RUI2RUM5Q0UyMTEzMTUA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.845661
+-----------------------------
+FECHA: 2026-06-10 17:38:51
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, estos son los últimos registros de inasistencia o tardanza:
+
+• Juana Luna Larco Herrera
+  Aula: 5° SECUNDARIA B
+  Fecha: 27/05/2026
+  Estado: Ausente
+
+• Alfonso Bernardo Ugarte Alaya
+  Aula: 4° SECUNDARIA B
+  Fecha: 27/05/2026
+  Estado: Ausente
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIwMjhDNzVCM0UzMkREQzFERTUA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.905396
+-----------------------------
+FECHA: 2026-06-10 17:40:30
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Estos son los alumnos vinculados a tu número:
+
+1. Juana Luna Larco Herrera - 5° SECUNDARIA B
+2. Alfonso Bernardo Ugarte Alaya - 4° SECUNDARIA B
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBI5QUJCNzM3NzRFQTNFODI0NTMA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.600985
+-----------------------------
+FECHA: 2026-06-10 17:42:56
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Hola Hector De la cruz, estos son los últimos registros de asistencia:
+
+• Juana Luna Larco Herrera
+  Aula: 5° SECUNDARIA B
+  Fecha: 27/05/2026
+  Estado: Ausente
+
+• Alfonso Bernardo Ugarte Alaya
+  Aula: 4° SECUNDARIA B
+  Fecha: 27/05/2026
+  Estado: Ausente
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBIxQzYyMTE4ODNFNkJCMzQyRDkA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.900449
+-----------------------------
+FECHA: 2026-06-10 17:43:00
+TIPO ENVIO: text
+TELEFONO DESTINO: 51902788276
+CONTENIDO: Estimado(a) Hector De la cruz, le informamos que el estudiante Juana Luna Larco Herrera registra inasistencia el día 10/06/2026 en el aula 5° SECUNDARIA B.
+
+Atentamente,
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51902788276","wa_id":"51902788276"}],"messages":[{"id":"wamid.HBgLNTE5MDI3ODgyNzYVAgARGBJGMDM3QzFBOTBBOTExRUM4QUMA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.62766
+-----------------------------
+FECHA: 2026-06-10 17:55:55
+TIPO ENVIO: text
+TELEFONO DESTINO: 51903599255
+CONTENIDO: Estimado(a) Hector De la cruz, le informamos que el estudiante BENJAMIN  DE LA CRUZ HUAMANI registra inasistencia el día 10/06/2026 en el aula 4° SECUNDARIA A.
+
+Atentamente,
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51903599255","wa_id":"51903599255"}],"messages":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI3NjVDRjFDOTE3QTdFOUREMDIA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 1.096267
+-----------------------------
+FECHA: 2026-06-10 17:56:45
+TIPO ENVIO: text
+TELEFONO DESTINO: 51903599255
+CONTENIDO: Hola Hector De la cruz, soy el chatbot de Nivel A.
+
+Alumnos vinculados:
+1. BENJAMIN  DE LA CRUZ HUAMANI - 4° SECUNDARIA A
+
+Puedes escribir:
+• asistencia
+• inasistencias
+• alumnos
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51903599255","wa_id":"51903599255"}],"messages":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI2NjA0RTc3RkZEMUIwRkJEMEIA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.507506
+-----------------------------
+FECHA: 2026-06-10 17:57:03
+TIPO ENVIO: text
+TELEFONO DESTINO: 51903599255
+CONTENIDO: Hola Hector De la cruz, estos son los últimos registros de asistencia:
+
+• BENJAMIN  DE LA CRUZ HUAMANI
+  Aula: 4° SECUNDARIA A
+  Fecha: 10/06/2026
+  Estado: Ausente
+
+• BENJAMIN  DE LA CRUZ HUAMANI
+  Aula: 4° SECUNDARIA A
+  Fecha: 27/05/2026
+  Estado: Ausente
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51903599255","wa_id":"51903599255"}],"messages":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI2QkY1RkNFQ0NBMENBOTFDRUYA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.515696
+-----------------------------
+FECHA: 2026-06-10 18:06:13
+TIPO ENVIO: text
+TELEFONO DESTINO: 51903599255
+CONTENIDO: Estimado(a) Hector De la cruz, le informamos que el estudiante Brisa Cistell De la cruz Huamani registra inasistencia el día 10/06/2026 en el aula 5° SECUNDARIA U.
+
+Atentamente,
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51903599255","wa_id":"51903599255"}],"messages":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI4NTFDNTdBREU1NDE3MjcxNTEA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.600689
+-----------------------------
+FECHA: 2026-06-10 18:06:58
+TIPO ENVIO: text
+TELEFONO DESTINO: 51903599255
+CONTENIDO: Hola Hector De la cruz, estos son los últimos registros de inasistencia o tardanza:
+
+• BENJAMIN  DE LA CRUZ HUAMANI
+  Aula: 4° SECUNDARIA A
+  Fecha: 10/06/2026
+  Estado: Ausente
+
+• Brisa Cistell De la cruz Huamani
+  Aula: 5° SECUNDARIA U
+  Fecha: 10/06/2026
+  Estado: Ausente
+
+• BENJAMIN  DE LA CRUZ HUAMANI
+  Aula: 4° SECUNDARIA A
+  Fecha: 27/05/2026
+  Estado: Ausente
+
+Nivel A
+HTTP CODE: 200
+OK: SI
+RESPUESTA META: {"messaging_product":"whatsapp","contacts":[{"input":"51903599255","wa_id":"51903599255"}],"messages":[{"id":"wamid.HBgLNTE5MDM1OTkyNTUVAgARGBI4OEM5RUQyQzk4QzYxOUFFNkIA"}]}
+ERROR CURL: 
+PRIMARY IP: 157.240.197.17
+TOTAL TIME: 0.505609
+-----------------------------
